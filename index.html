@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RealFit — Твій Спортзал</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#hero" class="logo">
+      <span class="logo-real">REAL</span><span class="logo-fit">FIT</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">Про нас</a></li>
+      <li><a href="#schedule">Графік</a></li>
+      <li><a href="#trainers">Тренери</a></li>
+      <li><a href="#membership">Абонементи</a></li>
+      <li><a href="#gallery">Галерея</a></li>
+      <li><a href="#reviews">Відгуки</a></li>
+      <li><a href="#contacts">Контакти</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn-login" onclick="openModal('loginModal')"><i class="fa-solid fa-right-to-bracket"></i> Вхід</button>
+      <button class="btn-register" onclick="openModal('registerModal')">Реєстрація</button>
+    </div>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="hero-badge">Фітнес нового рівня</span>
+    <h1 class="hero-title">Стань кращою<br><span>версією себе</span></h1>
+    <p class="hero-sub">Сучасне обладнання · Досвідчені тренери · Результат гарантовано</p>
+    <div class="hero-btns">
+      <a href="#membership" class="btn-primary">Купити абонемент</a>
+      <a href="#about" class="btn-outline">Дізнатись більше</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span>1200+</span><p>Членів клубу</p></div>
+      <div class="stat"><span>15</span><p>Тренерів</p></div>
+      <div class="stat"><span>8</span><p>Років досвіду</p></div>
+      <div class="stat"><span>24/7</span><p>Доступ</p></div>
+    </div>
+  </div>
+  <div class="hero-scroll"><i class="fa-solid fa-chevron-down"></i></div>
+</section>
+
+<!-- ========== QUOTE TICKER ========== -->
+<div class="quote-ticker">
+  <div class="ticker-track">
+    <span>💪 «Твоє тіло може все. Переконай свій розум.»</span>
+    <span>🔥 «Немає болю — немає результату.»</span>
+    <span>⚡ «Кожне тренування — крок до мети.»</span>
+    <span>🏆 «Чемпіони не народжуються — вони тренуються.»</span>
+    <span>💪 «Твоє тіло може все. Переконай свій розум.»</span>
+    <span>🔥 «Немає болю — немає результату.»</span>
+    <span>⚡ «Кожне тренування — крок до мети.»</span>
+    <span>🏆 «Чемпіони не народжуються — вони тренуються.»</span>
+  </div>
+</div>
+
+<!-- ========== ABOUT ========== -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="about-img-wrap">
+          <div class="about-img-placeholder">
+            <i class="fa-solid fa-dumbbell"></i>
+          </div>
+          <div class="about-badge-float">
+            <i class="fa-solid fa-award"></i>
+            <span>Кращий<br>Спортзал 2024</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <div class="section-label">Про RealFit</div>
+        <h2 class="section-title">Місце, де<br>народжуються <span>чемпіони</span></h2>
+        <p>RealFit — це не просто спортзал. Це простір, де кожен знаходить себе: від новачка до профі. Ми пропонуємо найсучасніше обладнання, програми для будь-якого рівня підготовки та тренерів, які щиро переймаються вашим прогресом.</p>
+        <p>З 2016 року ми допомагаємо людям змінювати своє тіло та психологічний стан через спорт.</p>
+        <ul class="about-features">
+          <li><i class="fa-solid fa-check-circle"></i> Понад 500 кв.м тренувальної площі</li>
+          <li><i class="fa-solid fa-check-circle"></i> Нове обладнання провідних брендів</li>
+          <li><i class="fa-solid fa-check-circle"></i> Індивідуальні та групові тренування</li>
+          <li><i class="fa-solid fa-check-circle"></i> Сауна, душові, роздягальні</li>
+          <li><i class="fa-solid fa-check-circle"></i> Безкоштовне паркування</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SCHEDULE ========== -->
+<section class="schedule" id="schedule">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Розклад</div>
+      <h2 class="section-title">Графік <span>занять</span></h2>
+      <p>Оберіть зручний час та приходьте тренуватись</p>
+    </div>
+    <div class="schedule-tabs">
+      <button class="tab-btn active" data-day="mon">Пн</button>
+      <button class="tab-btn" data-day="tue">Вт</button>
+      <button class="tab-btn" data-day="wed">Ср</button>
+      <button class="tab-btn" data-day="thu">Чт</button>
+      <button class="tab-btn" data-day="fri">Пт</button>
+      <button class="tab-btn" data-day="sat">Сб</button>
+      <button class="tab-btn" data-day="sun">Нд</button>
+    </div>
+    <div class="schedule-grid" id="scheduleGrid"></div>
+    <div class="hours-banner">
+      <i class="fa-solid fa-clock"></i>
+      <div>
+        <strong>Години роботи:</strong>
+        <span>Пн–Пт: 06:00–23:00 &nbsp;|&nbsp; Сб–Нд: 08:00–21:00</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TRAINERS ========== -->
+<section class="trainers" id="trainers">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Команда</div>
+      <h2 class="section-title">Наші <span>тренери</span></h2>
+      <p>Професіонали, що надихають та досягають результатів разом з вами</p>
+    </div>
+    <div class="trainers-grid" id="trainersGrid"></div>
+  </div>
+</section>
+
+<!-- ========== MEMBERSHIP ========== -->
+<section class="membership" id="membership">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Абонементи</div>
+      <h2 class="section-title">Оберіть свій <span>план</span></h2>
+      <p>Гнучкі варіанти для будь-якого ритму життя</p>
+    </div>
+    <div class="plans-grid">
+
+      <div class="plan-card">
+        <div class="plan-icon"><i class="fa-solid fa-bolt"></i></div>
+        <h3>Старт</h3>
+        <div class="plan-price"><span>799</span> грн/міс</div>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> Тренажерний зал</li>
+          <li><i class="fa-solid fa-check"></i> 3 відвідування/тиж</li>
+          <li><i class="fa-solid fa-check"></i> Роздягальні & душ</li>
+          <li class="off"><i class="fa-solid fa-xmark"></i> Групові заняття</li>
+          <li class="off"><i class="fa-solid fa-xmark"></i> Сауна</li>
+          <li class="off"><i class="fa-solid fa-xmark"></i> Персональний тренер</li>
+        </ul>
+        <button class="btn-plan" onclick="buyPlan('Старт', 799)">Придбати</button>
+      </div>
+
+      <div class="plan-card popular">
+        <div class="popular-badge">🔥 Популярний</div>
+        <div class="plan-icon"><i class="fa-solid fa-fire"></i></div>
+        <h3>Про</h3>
+        <div class="plan-price"><span>1299</span> грн/міс</div>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> Тренажерний зал</li>
+          <li><i class="fa-solid fa-check"></i> Необмежений доступ</li>
+          <li><i class="fa-solid fa-check"></i> Роздягальні & душ</li>
+          <li><i class="fa-solid fa-check"></i> Групові заняття</li>
+          <li><i class="fa-solid fa-check"></i> Сауна</li>
+          <li class="off"><i class="fa-solid fa-xmark"></i> Персональний тренер</li>
+        </ul>
+        <button class="btn-plan" onclick="buyPlan('Про', 1299)">Придбати</button>
+      </div>
+
+      <div class="plan-card">
+        <div class="plan-icon"><i class="fa-solid fa-crown"></i></div>
+        <h3>Еліт</h3>
+        <div class="plan-price"><span>2199</span> грн/міс</div>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> Тренажерний зал</li>
+          <li><i class="fa-solid fa-check"></i> Необмежений доступ</li>
+          <li><i class="fa-solid fa-check"></i> Роздягальні & душ</li>
+          <li><i class="fa-solid fa-check"></i> Групові заняття</li>
+          <li><i class="fa-solid fa-check"></i> Сауна</li>
+          <li><i class="fa-solid fa-check"></i> 4 заняття з тренером</li>
+        </ul>
+        <button class="btn-plan" onclick="buyPlan('Еліт', 2199)">Придбати</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== GALLERY ========== -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Галерея</div>
+      <h2 class="section-title">Наш <span>спортзал</span></h2>
+      <p>Поглянь на середовище, в якому відбуватиметься твоя трансформація</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item large"><div class="gallery-placeholder"><i class="fa-solid fa-dumbbell"></i><span>Тренажерний зал</span></div></div>
+      <div class="gallery-item"><div class="gallery-placeholder"><i class="fa-solid fa-person-running"></i><span>Кардіо зона</span></div></div>
+      <div class="gallery-item"><div class="gallery-placeholder"><i class="fa-solid fa-users"></i><span>Групові заняття</span></div></div>
+      <div class="gallery-item"><div class="gallery-placeholder"><i class="fa-solid fa-hot-tub-person"></i><span>Сауна</span></div></div>
+      <div class="gallery-item large"><div class="gallery-placeholder"><i class="fa-solid fa-weight-hanging"></i><span>Вільні ваги</span></div></div>
+      <div class="gallery-item"><div class="gallery-placeholder"><i class="fa-solid fa-spa"></i><span>Зона відпочинку</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== REVIEWS ========== -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Відгуки</div>
+      <h2 class="section-title">Що кажуть наші <span>члени</span></h2>
+    </div>
+    <div class="reviews-grid" id="reviewsGrid"></div>
+    <div class="add-review-wrap">
+      <button class="btn-primary" onclick="openModal('reviewModal')"><i class="fa-solid fa-pen"></i> Залишити відгук</button>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACTS ========== -->
+<section class="contacts" id="contacts">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Контакти</div>
+      <h2 class="section-title">Як нас <span>знайти</span></h2>
+    </div>
+    <div class="contacts-grid">
+      <div class="contacts-info">
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <strong>Адреса</strong>
+            <p>вул. Спортивна, 12, Київ</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <strong>Телефон</strong>
+            <p><a href="tel:+380991234567">+38 (099) 123-45-67</a></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <strong>Email</strong>
+            <p><a href="mailto:info@realfit.ua">info@realfit.ua</a></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
+          <div>
+            <strong>Години роботи</strong>
+            <p>Пн–Пт: 06:00–23:00</p>
+            <p>Сб–Нд: 08:00–21:00</p>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-btn instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-btn facebook" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-btn telegram" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+          <a href="#" class="social-btn tiktok" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" class="social-btn youtube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="contacts-map">
+        <div class="map-placeholder">
+          <i class="fa-solid fa-map-location-dot"></i>
+          <p>Вул. Спортивна, 12<br>Київ, Україна</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-real">REAL</span><span class="logo-fit">FIT</span></div>
+        <p>Твій шлях до ідеального тіла починається тут. Приєднуйся до спільноти RealFit.</p>
+        <div class="social-links">
+          <a href="#" class="social-btn instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-btn facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-btn telegram"><i class="fa-brands fa-telegram"></i></a>
+          <a href="#" class="social-btn tiktok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Навігація</h4>
+        <ul>
+          <li><a href="#about">Про нас</a></li>
+          <li><a href="#schedule">Графік</a></li>
+          <li><a href="#trainers">Тренери</a></li>
+          <li><a href="#membership">Абонементи</a></li>
+          <li><a href="#gallery">Галерея</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Послуги</h4>
+        <ul>
+          <li><a href="#">Персональні тренування</a></li>
+          <li><a href="#">Групові класи</a></li>
+          <li><a href="#">Дієтологія</a></li>
+          <li><a href="#">Масаж</a></li>
+          <li><a href="#">Сауна</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Контакти</h4>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i> вул. Спортивна, 12, Київ</li>
+          <li><i class="fa-solid fa-phone"></i> +38 (099) 123-45-67</li>
+          <li><i class="fa-solid fa-envelope"></i> info@realfit.ua</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 RealFit. Всі права захищені.</p>
+      <p>Розроблено з ❤️ для спортсменів</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ========== MODALS ========== -->
+<div class="modal-overlay" id="loginModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('loginModal')">&times;</button>
+    <div class="modal-logo"><span class="logo-real">REAL</span><span class="logo-fit">FIT</span></div>
+    <h2>Вхід до акаунту</h2>
+    <form class="auth-form" onsubmit="handleLogin(event)">
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" placeholder="your@email.com" required />
+      </div>
+      <div class="form-group">
+        <label>Пароль</label>
+        <div class="pass-wrap">
+          <input type="password" id="loginPass" placeholder="••••••••" required />
+          <button type="button" class="pass-toggle" onclick="togglePass('loginPass')"><i class="fa-solid fa-eye"></i></button>
+        </div>
+      </div>
+      <a href="#" class="forgot-link">Забули пароль?</a>
+      <button type="submit" class="btn-primary full">Увійти</button>
+    </form>
+    <p class="modal-switch">Немає акаунту? <a onclick="switchModal('loginModal','registerModal')">Зареєструватись</a></p>
+  </div>
+</div>
+
+<div class="modal-overlay" id="registerModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('registerModal')">&times;</button>
+    <div class="modal-logo"><span class="logo-real">REAL</span><span class="logo-fit">FIT</span></div>
+    <h2>Реєстрація</h2>
+    <form class="auth-form" onsubmit="handleRegister(event)">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Ім'я</label>
+          <input type="text" placeholder="Іван" required />
+        </div>
+        <div class="form-group">
+          <label>Прізвище</label>
+          <input type="text" placeholder="Петренко" required />
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" placeholder="your@email.com" required />
+      </div>
+      <div class="form-group">
+        <label>Телефон</label>
+        <input type="tel" placeholder="+38 (0__) ___-__-__" />
+      </div>
+      <div class="form-group">
+        <label>Пароль</label>
+        <div class="pass-wrap">
+          <input type="password" id="regPass" placeholder="Мінімум 8 символів" required />
+          <button type="button" class="pass-toggle" onclick="togglePass('regPass')"><i class="fa-solid fa-eye"></i></button>
+        </div>
+      </div>
+      <button type="submit" class="btn-primary full">Зареєструватись</button>
+    </form>
+    <p class="modal-switch">Вже маєш акаунт? <a onclick="switchModal('registerModal','loginModal')">Увійти</a></p>
+  </div>
+</div>
+
+<div class="modal-overlay" id="reviewModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('reviewModal')">&times;</button>
+    <h2>Залишити відгук</h2>
+    <form class="auth-form" onsubmit="submitReview(event)">
+      <div class="form-group">
+        <label>Ваше ім'я</label>
+        <input type="text" id="reviewName" placeholder="Іван Петренко" required />
+      </div>
+      <div class="form-group">
+        <label>Оцінка</label>
+        <div class="star-rating" id="starRating">
+          <i class="fa-solid fa-star" data-val="1"></i>
+          <i class="fa-solid fa-star" data-val="2"></i>
+          <i class="fa-solid fa-star" data-val="3"></i>
+          <i class="fa-solid fa-star" data-val="4"></i>
+          <i class="fa-solid fa-star" data-val="5"></i>
+        </div>
+        <input type="hidden" id="reviewRating" value="0" />
+      </div>
+      <div class="form-group">
+        <label>Відгук</label>
+        <textarea id="reviewText" rows="4" placeholder="Розкажіть про свій досвід..." required></textarea>
+      </div>
+      <button type="submit" class="btn-primary full">Надіслати</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal-overlay" id="buyModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('buyModal')">&times;</button>
+    <h2>Придбати абонемент</h2>
+    <div id="buyPlanInfo"></div>
+    <form class="auth-form" onsubmit="handleBuy(event)">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Ім'я</label>
+          <input type="text" placeholder="Іван" required />
+        </div>
+        <div class="form-group">
+          <label>Прізвище</label>
+          <input type="text" placeholder="Петренко" required />
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Телефон</label>
+        <input type="tel" placeholder="+38 (0__) ___-__-__" required />
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" placeholder="your@email.com" required />
+      </div>
+      <div class="form-group">
+        <label>Номер картки</label>
+        <input type="text" placeholder="0000 0000 0000 0000" maxlength="19" oninput="formatCard(this)" required />
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Термін дії</label>
+          <input type="text" placeholder="MM/YY" maxlength="5" required />
+        </div>
+        <div class="form-group">
+          <label>CVV</label>
+          <input type="text" placeholder="•••" maxlength="3" required />
+        </div>
+      </div>
+      <button type="submit" class="btn-primary full"><i class="fa-solid fa-lock"></i> Оплатити</button>
+    </form>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
